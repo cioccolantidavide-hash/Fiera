@@ -1,0 +1,36 @@
+Torneo del Drago,Approdo del Re,spada,5000 dragoni d'oro,32
+Sfida dei Cavalieri,Viale del Trono,giostra,3000 dragoni d'oro,16
+Rissa delle Isole di Ferro,Pyke,mazze,4000 dragoni d'oro,24
+Torneo della Rosa,Alto Giardino,lancia,3500 dragoni d'oro,20
+Duello del Leone,Castel Granito,spada corta,4500 dragoni d'oro,28
+Torneo del Corvo,Corvo Nero,arco,2000 dragoni d'oro,12
+###
+Fabbri di Ferro,Grande Fucina,forgiatura,intermedio,Gendry Baratheon
+Tessitura Antica,Atelier di Alto Giardino,tessitura,principiante,Margaery Tyrell
+Creazione di Spade,Officina di Roccia del Drago,spade,avanzato,Davos Seaworth
+Intaglio del Legno,Septon della Foresta,intaglio,intermedio,Meera Reed
+Costruzione di Armature,Accademia di Bravoos,armature,esperto,Jaqen H'ghar
+Laboratorio di Vetro,Isola delle Facce,vetro,principiante,Jojen Reed
+###
+Festa del Vino di Dorne,Castello di Sunspear,vini rossi,Oberyn Martell,Dorne
+Serata di Vini del Re,Gran Sala del Nord,vini bianchi,Jon Snow,Grande Inverno
+Sagra dei Vini di Arbor,Castello Redwyne,vini dolci,Maestro Pycelle,Arbor
+Degustazione dei Vini delle Torri Gemelle,Le Torri Gemelle,vini misti,Walda Frey,Le Torri Gemelle
+Vinitaly di Approdo del Re,Giardino del Re,vini frizzanti,Cersei Lannister,Approdo del Re
+Gala dei Vini del Mare Stretto,Isola del Mare Stretto,vini rosé,Sansa Stark,Isola del Mare Stretto
+###
+Leggende del Nord,Gran Sala di Grande Inverno,Bran Stark,2 ore,miti e leggende del Nord
+Racconti di Valyria,Torre della Mano,Tyrion Lannister,1.5 ore,storie di Valyria
+Ballate di Westeros,Castello Blackfish,Brynden Tully,1.8 ore,storie dei Tully
+Canti degli Antichi Dei,Foresta degli Dei,Jon Snow,2.5 ore,miti degli Antichi Dei
+Fables di Essos,Cittadella Vecchia,Gilly,1.2 ore,leggende di Essos
+Nove Storie,Isola Nera,Samwell Tarly,1.7 ore,storie della Confraternita
+###
+Jon Snow,Nobile,["Torneo del Drago", "Serata di Vini del Re", "Canti degli Antichi Dei"]
+Arya Stark,Assassina,["Racconti di Valyria", "Torneo del Drago", "Nove Storie"]
+Tyrion Lannister,Nobile,["Racconti di Valyria", "Vinitaly di Approdo del Re"]
+Daenerys Targaryen,Regina,["Torneo del Drago", "Festa del Vino di Dorne"]
+Sansa Stark,Nobile,["Torneo della Rosa", "Gala dei Vini del Mare Stretto"]
+Bran Stark,Re,["Leggende del Nord"]
+Jaime Lannister,Cavaliere,["Duello del Leone", "Vinitaly di Approdo del Re"]
+Bronn,Mercenario,["Rissa delle Isole di Ferro", "Torneo del Corvo"]
