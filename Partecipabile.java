@@ -3,7 +3,7 @@ public interface Partecipabile
 {
 	public void aggiungiPartecipante(Partecipante partecipante);
 	public void rimuoviPartecipante(Partecipante partecipante);
-	List<Partecipante> ottieniPartecipanti(GestoreEventi<? extends Partecipabile> gestore);
+	public List<Partecipante> ottieniPartecipanti(GestoreEventi<? extends Partecipabile> gestore);
 
 
 }

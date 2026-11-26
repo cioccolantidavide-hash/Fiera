@@ -18,14 +18,9 @@ public abstract class Evento implements Partecipabile{
 		partecipante.rimuoviPartecipazione(this);
 	}
 	@Override
-	public Evento ottieniPartecipanti()
+	public List<Partecipante> ottieniPartecipanti(GestoreEventi<? extends Partecipabile> gestore)
 	{
-
-	}
-	@Override
-	List<Partecipante> ottieniPartecipanti(GestoreEventi<? extends Partecipabile> gestore)
-	{
-
+		return gestore.ottieniPartecipanti(this);
 	}
 	
 	

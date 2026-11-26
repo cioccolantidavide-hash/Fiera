@@ -1,4 +1,5 @@
 //tiene lista e venti e partecipanti di quel tipo
+//generaReport(), generaStatistiche(), gestisciSovrapposizioniEventi()
 import java.util.*;
 public class GestoreEventi<T extends Evento & Partecipabile>
 {
@@ -8,6 +9,6 @@ public class GestoreEventi<T extends Evento & Partecipabile>
 	public List<Partecipante> ottieniPartecipanti(Evento evento)
 	{
 		return partecipanti.stream()
-			.filter(partecipante -> partecipanti)
+			.filter(p -> p.partecipa(evento)).toList();
 	}
 }
