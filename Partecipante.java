@@ -35,6 +35,12 @@ public class Partecipante
 	{
 		partecipazioni.remove(evento);
 	}
+	public boolean partecipa(Evento evento)
+	{
+		if(this.partecipazioni.contains(evento)) return true;
+		else return false;
+	}
 			
 }
 
+ 

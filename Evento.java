@@ -8,14 +8,14 @@ public abstract class Evento implements Partecipabile{
 	abstract String ottieniDettagliEvento();
 
 	@Override 
-	public void aggiungiPartecipante()
+	public void aggiungiPartecipante(Partecipante partecipante)
 	{
-		Evento.aggiungiPartecipante(this);
+		partecipante.aggiungiPartecipazione(this);
 	}
 	@Override
-	public void rimuoviPartecipante()
+	public void rimuoviPartecipante(Partecipante partecipante)
 	{
-
+		partecipante.rimuoviPartecipazione(this);
 	}
 	@Override
 	public Evento ottieniPartecipanti()

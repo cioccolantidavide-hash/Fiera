@@ -1,9 +1,8 @@
 import java.util.List;
 public interface Partecipabile
 {
-	public void aggiungiPartecipante();
-	public void rimuoviPartecipante();
-	public Evento ottieniPartecipanti();
+	public void aggiungiPartecipante(Partecipante partecipante);
+	public void rimuoviPartecipante(Partecipante partecipante);
 	List<Partecipante> ottieniPartecipanti(GestoreEventi<? extends Partecipabile> gestore);
 
 
