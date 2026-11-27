@@ -1,4 +1,8 @@
+package interfaccia;
 import java.util.List;
+
+import entita.Partecipante;
+import gestore.GestoreEventi;
 public interface Partecipabile
 {
 	public void aggiungiPartecipante(Partecipante partecipante);

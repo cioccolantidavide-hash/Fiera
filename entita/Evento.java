@@ -1,9 +1,18 @@
+package entita;
 import java.util.List;
+
+import gestore.GestoreEventi;
+import interfaccia.Partecipabile;
 
 public abstract class Evento implements Partecipabile{
 	private String nomeEvento;
 	private String location;
 
+	public Evento(String nomeEvento, String location)
+	{
+		this.nomeEvento = nomeEvento;
+		this.location = location;
+	}
 	abstract String gestisciInformazioniEvento();
 	abstract String ottieniDettagliEvento();
 
