@@ -13,8 +13,13 @@ public abstract class Evento implements Partecipabile{
 		this.nomeEvento = nomeEvento;
 		this.location = location;
 	}
+	public String getNomeEvento()
+	{
+		return this.nomeEvento;
+	}
 	abstract String gestisciInformazioniEvento();
 	abstract String ottieniDettagliEvento();
+
 
 	@Override 
 	public void aggiungiPartecipante(Partecipante partecipante)
