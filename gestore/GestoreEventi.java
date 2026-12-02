@@ -17,6 +17,10 @@ public class GestoreEventi<T extends Evento & Partecipabile>
 			.filter(p -> p.partecipa(evento)).toList();
 	}
 
+	public List<Evento> getListaEventi()
+	{
+		return this.eventi;
+	}
 	public void salvaEvento(T evento)
 	{
 		eventi.add(evento);

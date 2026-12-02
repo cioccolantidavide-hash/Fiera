@@ -1,20 +1,23 @@
 package gestore;
 import java.io.BufferedReader;
 import java.io.FileReader;
-
+import java.util.ArrayList;
 import java.util.List;
 
 import entita.DegustazioneVini;
 import entita.Evento;
 import entita.LaboratorioArtigianale;
 import entita.Partecipante;
+import entita.SpettacoloRacconti;
 import entita.TorneoCombattimento;
 
-public class lettoreFile 
+public class LettoreFile 
 {
     String fileName = "input.txt";
-    List<Evento> listaEventi;
-    List<Partecipante> listaPartecipanti;
+    GestoreEventi<TorneoCombattimento> gestoreTorneoCombattimento;
+    GestoreEventi<LaboratorioArtigianale> gestoreLaboratorioArtigianale;
+    GestoreEventi<DegustazioneVini> gestoreDegustazioneVini;
+    GestoreEventi<SpettacoloRacconti> gestoreSpettacoloRacconti;
     public void leggiTorneoCombattimento()
     {
         try(BufferedReader input = new BufferedReader(new FileReader(fileName)))
@@ -26,7 +29,7 @@ public class lettoreFile
                 rigaDivisa = riga.split(",");
                 TorneoCombattimento obj = new TorneoCombattimento(rigaDivisa[0], rigaDivisa[1], 
                     rigaDivisa[2], rigaDivisa[3], Integer.parseInt(rigaDivisa[4]));
-                listaEventi.add(obj);
+                gestoreTorneoCombattimento.salvaEvento(obj);
 
             }
         }
@@ -48,7 +51,7 @@ public class lettoreFile
                 rigaDivisa = riga.split(",");
                 LaboratorioArtigianale obj = new LaboratorioArtigianale(rigaDivisa[0], rigaDivisa[1], rigaDivisa[2],
                      rigaDivisa[3], rigaDivisa[4]);
-                listaEventi.add(obj);
+                gestoreLaboratorioArtigianale.salvaEvento(obj);
             }
             
         }
@@ -73,7 +76,7 @@ public class lettoreFile
                 rigaDivisa = riga.split(",");
                 DegustazioneVini obj = new DegustazioneVini(rigaDivisa[0], rigaDivisa[1], rigaDivisa[2],
                      rigaDivisa[3], rigaDivisa[4]);
-                listaEventi.add(obj);
+                gestoreDegustazioneVini.salvaEvento(obj);
             }
             
         }
@@ -96,9 +99,9 @@ public class lettoreFile
             while((riga = input.readLine()).contains("##") == false)
             {
                 rigaDivisa = riga.split(",");
-                DegustazioneVini obj = new DegustazioneVini(rigaDivisa[0], rigaDivisa[1], rigaDivisa[2],
+                SpettacoloRacconti obj = new SpettacoloRacconti(rigaDivisa[0], rigaDivisa[1], rigaDivisa[2],
                      rigaDivisa[3], rigaDivisa[4]);
-                listaEventi.add(obj);
+                gestoreSpettacoloRacconti.salvaEvento(obj);
             }
             
         }
@@ -130,7 +133,13 @@ public class lettoreFile
                 Partecipante obj = new Partecipante(datiPartecipante[0], datiPartecipante[1]);
                 for(String nomeEvento : datiPartecipazioni)
                 {
-                    obj.aggiungiPartecipazione(listaEventi.stream()
+                    obj.aggiungiPartecipazione(gestoreDegustazioneVini.getListaEventi().stream()
+                        .filter(l -> l.getNomeEvento().equals(nomeEvento)).findFirst().orElse(null));
+                    obj.aggiungiPartecipazione(gestoreLaboratorioArtigianale.getListaEventi().stream()
+                        .filter(l -> l.getNomeEvento().equals(nomeEvento)).findFirst().orElse(null));
+                    obj.aggiungiPartecipazione(gestoreSpettacoloRacconti.getListaEventi().stream()
+                        .filter(l -> l.getNomeEvento().equals(nomeEvento)).findFirst().orElse(null));
+                    obj.aggiungiPartecipazione(gestoreTorneoCombattimento.getListaEventi().stream()
                         .filter(l -> l.getNomeEvento().equals(nomeEvento)).findFirst().orElse(null));
                 }
             }
@@ -140,5 +149,14 @@ public class lettoreFile
         {
             // TODO: handle exception
         }
+    }
+    public List<GestoreEventi<? extends Evento>> getGestori()
+    {
+        List<GestoreEventi<? extends Evento>> listaGestoreEventi = new ArrayList<>();
+        listaGestoreEventi.add(gestoreTorneoCombattimento);
+        listaGestoreEventi.add(gestoreDegustazioneVini);
+        listaGestoreEventi.add(gestoreLaboratorioArtigianale);
+        listaGestoreEventi.add(gestoreSpettacoloRacconti);
+        return listaGestoreEventi;
     }
 }

@@ -30,6 +30,7 @@ public class Partecipante
 
 	public void aggiungiPartecipazione(Evento evento)
 	{
+		if(evento == null) return;
 		this.partecipazioni.add(evento);
 	}
 	public void rimuoviPartecipazione(Evento evento)
