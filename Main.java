@@ -1,7 +1,15 @@
+import gestore.GestoreTask;
+
 public class Main
 {
 	
 
+	public static void main(String[] args)
+	{
+		GestoreTask gestoreTask = new GestoreTask();
+		gestoreTask.assegnaDati();
+		gestoreTask.task1();	
+	}
 	public static void task1()
 	{
 		//fai un foreach per cui passi per ogni tivo ti evento e in output da

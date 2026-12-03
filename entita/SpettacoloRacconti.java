@@ -39,8 +39,8 @@ public class SpettacoloRacconti extends Evento
         return null;
     }
     @Override
-    String ottieniDettagliEvento() {
-        // TODO Auto-generated method stub
-        return null;
+    public String ottieniDettagliEvento() {
+        String dettagli = nomeEvento + "," + location + narratore;
+        return dettagli;
     }
 }

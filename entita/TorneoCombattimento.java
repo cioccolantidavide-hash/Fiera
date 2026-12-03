@@ -33,9 +33,9 @@ public class TorneoCombattimento extends Evento
         this.numeroPartecipanti = numeroPartecipanti;
     }
     @Override
-    String ottieniDettagliEvento() {
-        // TODO Auto-generated method stub
-        return null;
+    public String ottieniDettagliEvento() {
+        String dettagli = nomeEvento + "," + location;
+        return dettagli;
     }
     @Override
     String gestisciInformazioniEvento() {

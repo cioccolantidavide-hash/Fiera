@@ -46,9 +46,10 @@ public class LaboratorioArtigianale extends Evento
     }
 
     @Override
-    String ottieniDettagliEvento() {
-        // TODO Auto-generated method stub
-        return null;
+    public String ottieniDettagliEvento() {
+        String dettagli = nomeEvento + "," + location + maestroArtigiano;
+        return dettagli;
+        
     }
 
 }

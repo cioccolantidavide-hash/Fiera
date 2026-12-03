@@ -5,8 +5,8 @@ import gestore.GestoreEventi;
 import interfaccia.Partecipabile;
 
 public abstract class Evento implements Partecipabile{
-	private String nomeEvento;
-	private String location;
+	protected  String nomeEvento;
+	protected  String location;
 
 	public Evento(String nomeEvento, String location)
 	{
@@ -18,7 +18,7 @@ public abstract class Evento implements Partecipabile{
 		return this.nomeEvento;
 	}
 	abstract String gestisciInformazioniEvento();
-	abstract String ottieniDettagliEvento();
+	public abstract String ottieniDettagliEvento();
 
 
 	@Override 
