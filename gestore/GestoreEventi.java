@@ -10,6 +10,12 @@ public class GestoreEventi<T extends Evento & Partecipabile>
 {
 	private List<Evento> eventi;
 	private List<Partecipante> partecipanti;
+
+	public GestoreEventi()
+	{
+		this.eventi = new ArrayList<>();
+		this.partecipanti = new ArrayList<>();
+	}
 	
 	public List<Partecipante> ottieniPartecipanti(Evento evento)
 	{

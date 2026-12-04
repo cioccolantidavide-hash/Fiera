@@ -3,7 +3,6 @@ package gestore;
 import java.util.ArrayList;
 import java.util.List;
 
-import javax.crypto.AEADBadTagException;
 
 import entita.DegustazioneVini;
 import entita.Evento;
@@ -30,6 +29,7 @@ public class GestoreTask
     }
     public void task1()
     {
+        System.out.println("##task1##");
         for(int i=0; i<gestoreTorneoCombattimento.getListaEventi().size(); i++)
         {
             System.out.println(gestoreTorneoCombattimento.getListaEventi().get(i).ottieniDettagliEvento());

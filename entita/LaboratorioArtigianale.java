@@ -47,7 +47,7 @@ public class LaboratorioArtigianale extends Evento
 
     @Override
     public String ottieniDettagliEvento() {
-        String dettagli = nomeEvento + "," + location + maestroArtigiano;
+        String dettagli = nomeEvento + "," + location + "," +maestroArtigiano;
         return dettagli;
         
     }

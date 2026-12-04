@@ -18,6 +18,20 @@ public class LettoreFile
     GestoreEventi<LaboratorioArtigianale> gestoreLaboratorioArtigianale;
     GestoreEventi<DegustazioneVini> gestoreDegustazioneVini;
     GestoreEventi<SpettacoloRacconti> gestoreSpettacoloRacconti;
+
+    public LettoreFile()
+    {
+        gestoreTorneoCombattimento = new GestoreEventi<>();
+        gestoreLaboratorioArtigianale = new GestoreEventi<>();
+        gestoreDegustazioneVini = new GestoreEventi<>();
+        gestoreSpettacoloRacconti = new GestoreEventi<>();
+
+        leggiTorneoCombattimento();
+        leggiLaboratorioArtigianale();
+        leggiDegustazioneVini();
+        leggiSpettacoliRacconti();
+        leggiPartecipanti();
+    }
     public void leggiTorneoCombattimento()
     {
         try(BufferedReader input = new BufferedReader(new FileReader(fileName)))

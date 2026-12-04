@@ -46,7 +46,7 @@ public class DegustazioneVini extends Evento
 
     @Override
     public String ottieniDettagliEvento() {
-        String dettagli = nomeEvento + "," + location + maestroCantiniere;
+        String dettagli = nomeEvento + "," + location + ","+ maestroCantiniere;
         return dettagli;
     }
 

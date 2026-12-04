@@ -40,7 +40,7 @@ public class SpettacoloRacconti extends Evento
     }
     @Override
     public String ottieniDettagliEvento() {
-        String dettagli = nomeEvento + "," + location + narratore;
+        String dettagli = nomeEvento + "," + location +  "," + narratore;
         return dettagli;
     }
 }
